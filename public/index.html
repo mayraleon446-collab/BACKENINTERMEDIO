@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo editorial</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Catálogo editorial</h1>
+  <section>
+    <h2>Libros</h2>
+    <div class="actions">
+      <button id="all" type="button">Ver catálogo</button>
+      <form id="find">
+        <label for="id">ID del libro</label>
+        <input id="id" type="number" min="1" max="4294967295" step="1" required>
+        <button>Buscar</button>
+      </form>
+    </div>
+    <p id="book-status" role="status"></p>
+    <div class="table"><table hidden id="books">
+      <thead><tr><th>ID</th><th>Título</th><th>Autor</th><th>Páginas</th><th>Publicación</th><th>Editorial</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>Hora local</h2>
+    <p>IPAPI estima tu ubicación a partir de la IP pública.</p>
+    <div class="actions">
+      <button id="location">Consultar ubicación y hora</button>
+      <button id="save">Consultar y guardar hora</button>
+      <button id="history">Ver registros guardados</button>
+    </div>
+    <p id="time-status" role="status"></p>
+    <pre id="time-result" hidden></pre>
+  </section>
+</main>
+</body>
+</html>
